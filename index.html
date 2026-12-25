@@ -30,7 +30,7 @@ html,body{margin:0;height:100%;background:#FFD21F;color:#17172B;font-family:-app
     timer=setTimeout(function(){$('direct').href=APP+k;$('direct').hidden=false;},12000);
   }
   addEventListener('message',function(e){
-    if(!/^https:\/\/([a-z0-9-]+\.)*(script\.googleusercontent\.com|script\.google\.com)$/.test(e.origin)||!e.data||e.data.abc!=='ready')return;
+    if(!/^https:\/\/[a-z0-9-]+-script\.googleusercontent\.com$/.test(e.origin)||!e.data||e.data.abc!=='ready')return;
     clearTimeout(timer);$('cover').className='off';
   });
   addEventListener('hashchange',start);start();
